@@ -217,8 +217,7 @@ pub static INTER_FACES: [(Weight, &[u8]); 4] = [
     (Weight::Medium, include_bytes!("../../android/app/src/main/assets/fonts/Inter-Medium.ttf")),
     (Weight::SemiBold, include_bytes!("../../android/app/src/main/assets/fonts/Inter-SemiBold.ttf")),
     (Weight::Bold, include_bytes!("../../android/app/src/main/assets/fonts/Inter-Bold.ttf")),
-];
-
+ ];
 
 /// Simplified Chinese labels for the desktop interface. Keep the English key so the same source
 /// remains easy to compare with the Android interface and upstream terminology.
@@ -252,7 +251,9 @@ pub fn translate(text: &str) -> Cow<'_, str> {
         "Delete this set and its brushes?" => "删除此画笔集及其中的画笔？",
         "Reset brush" | "Reset this brush?" => "重置画笔",
         "Reset all brush settings" => "重置所有画笔设置",
-        "Resetting the brush will bring it back to how it is now. It can't be undone." => "重置画笔将恢复其当前状态。此操作无法撤销。",
+        "Resetting the brush will bring it back to how it is now. It can't be undone." => {
+            "重置画笔将恢复其当前状态。此操作无法撤销。"
+        }
         "Brush properties" => "画笔属性",
         "Brush behavior" => "画笔行为",
         "Brush cursor" | "Brush Cursor" => "画笔光标",
@@ -489,14 +490,20 @@ pub fn translate(text: &str) -> Cow<'_, str> {
         "Customize icon" => "自定义图标",
         "Filter Layer" => "滤镜图层",
         "Hover fill" => "悬停填充",
-        "How far the pen moves before a brush's speed dynamics count it as fast." => "控制画笔速度动态将笔的移动判定为快速所需的距离。",
+        "How far the pen moves before a brush's speed dynamics count it as fast." => {
+            "控制画笔速度动态将笔的移动判定为快速所需的距离。"
+        }
         "Insert a private file" => "插入私有文件",
         "Insert a private photo" => "插入私有照片",
-        "It goes back to its last reset point, or to how it came. It can't be undone." => "它将恢复到上一个重置点或初始状态。此操作无法撤销。",
+        "It goes back to its last reset point, or to how it came. It can't be undone." => {
+            "它将恢复到上一个重置点或初始状态。此操作无法撤销。"
+        }
         "Jitter Lateral" => "横向抖动",
         "Jitter Linear" => "线性抖动",
         "New artworks don't record their time-lapse." => "新建作品不会录制延时摄影。",
-        "Nothing imported yet. Import a .procraft-plugin file to add one." => "尚未导入任何内容。导入 .procraft-plugin 文件以添加插件。",
+        "Nothing imported yet. Import a .procraft-plugin file to add one." => {
+            "尚未导入任何内容。导入 .procraft-plugin 文件以添加插件。"
+        }
         "Nothing is drawn there." => "此处没有绘制内容。",
         "Now a plugin" => "新建插件",
         "Paste Private" => "粘贴私有内容",
@@ -511,10 +518,14 @@ pub fn translate(text: &str) -> Cow<'_, str> {
         "Shared Reference" => "共享参考",
         "Size compression" => "尺寸压缩",
         "Start Gallery Recovery" => "开始画廊恢复",
-        "Strokes made in an adjustment undo together once it is left." => "离开调整面板后，在调整过程中绘制的笔划会一起撤销。",
+        "Strokes made in an adjustment undo together once it is left." => {
+            "离开调整面板后，在调整过程中绘制的笔划会一起撤销。"
+        }
         "Take a private photo" => "拍摄私有照片",
         "Taper properties" => "渐隐属性",
-        "The pair becomes two brushes again, side by side in the set. It can't be undone." => "这对画笔将恢复为画笔集中并排的两支画笔。此操作无法撤销。",
+        "The pair becomes two brushes again, side by side in the set. It can't be undone." => {
+            "这对画笔将恢复为画笔集中并排的两支画笔。此操作无法撤销。"
+        }
         "This couldn't be removed." => "无法移除此内容。",
         "This works on one layer at a time: choose just one." => "此操作一次只能应用于一个图层：请只选择一个图层。",
         "Those meshes aren't in the same texture set" => "这些网格不属于同一个纹理集",
@@ -589,8 +600,6 @@ pub fn translate(text: &str) -> Cow<'_, str> {
     };
     Cow::Borrowed(chinese)
 }
-
-
 
 /// Inter (bundled with the Android app, OFL) for all text, egui's own fonts behind it for what it
 /// lacks, and the system's behind those for other scripts (read on a thread of their own, put in
