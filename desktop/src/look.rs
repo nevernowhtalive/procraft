@@ -322,7 +322,6 @@ pub fn translate(text: &str) -> Cow<'_, str> {
         "Delete shared layer?" => "删除共享图层？",
         "Locked layer selection" => "锁定图层选择",
         "Background color" | "Background colour" | "background colour" => "背景颜色",
-        "Background color" => "背景颜色",
         "Canvas information" => "画布信息",
         "Canvas copied" => "已复制画布",
         "Copy canvas" => "复制画布",
@@ -335,7 +334,6 @@ pub fn translate(text: &str) -> Cow<'_, str> {
         "Canvas Orientation Memory" => "记忆画布方向",
         "Selection mask visibility" => "选区蒙版可见性",
         "Select All" => "全选",
-        "Selection" => "选区",
         "Drawing Guide" => "绘图指南",
         "Edit Drawing Guide" => "编辑绘图指南",
         "Assisted Drawing" => "辅助绘图",
@@ -404,7 +402,6 @@ pub fn translate(text: &str) -> Cow<'_, str> {
         "Color pressure" | "Colour pressure" => "颜色压力",
         "Color barrel roll" | "Colour barrel roll" => "颜色笔身旋转",
         "Color Description Notifications" => "颜色描述通知",
-        "Previous colour" => "上一个颜色",
         "High contrast" => "高对比度",
         "Light interface" => "浅色界面",
         "Screen Size" | "screen size" => "屏幕尺寸",
@@ -423,17 +420,12 @@ pub fn translate(text: &str) -> Cow<'_, str> {
         "Reset all" => "全部重置",
         "Turn on" => "开启",
         "Turn Off" | "Turn off" => "关闭",
-        "Turn off" => "关闭",
-        "Turn on" => "开启",
         "Show while hovering" => "悬停时显示",
         "Show while painting" => "绘制时显示",
         "Show the interface" | "show the interface" => "显示界面",
         "About ProCraft" => "关于 ProCraft",
         "Version " => "版本 ",
-        "About this brush" => "关于此画笔",
-        "No results" => "无结果",
         "No code answers to it." => "没有可用于此操作的代码。",
-        "Group is empty" => "群组为空",
         "Can't save" => "无法保存",
         "Can't import this plugin" => "无法导入此插件",
         "Can't insert it" => "无法插入",
@@ -451,27 +443,19 @@ pub fn translate(text: &str) -> Cow<'_, str> {
         "The palettes couldn't be kept." => "无法保留调色板。",
         "Adjustment applied" => "已应用调整",
         "Delete this library?" => "删除此画笔库？",
-        "Delete these brushes?" => "删除这些画笔？",
-        "Delete this set and its brushes?" => "删除此画笔集及其中的画笔？",
-        "Reset this brush?" => "重置此画笔？",
         "Remove this plugin?" => "移除此插件？",
         "New reset point?" => "创建新的重置点？",
         "Create new reset point" => "创建新的重置点",
-        "Drawing Guide" => "绘图指南",
         "Edit Layout" => "编辑布局",
         "Edit lighting & environment" => "编辑灯光与环境",
         "3D Materials" => "3D 材质",
         "3D preview" | "3d preview" => "3D 预览",
         "View in AR" => "在 AR 中查看",
         "Unsupported model features" => "不支持的模型功能",
-        "Brush libraries" => "画笔库",
-        "No results" => "无结果",
         "Studio preview" | "studio preview" => "工作室预览",
         "Preview properties" => "预览属性",
         "Preview render" => "预览渲染",
-        "Clear drawing pad" => "清空绘画板",
         "Tool Belt" | "tool belt" => "工具栏",
-        "Tool Belt" => "工具栏",
         "Tool Belt corners" => "工具栏圆角",
         "Follow size" => "跟随尺寸",
         "Follow stroke" => "跟随笔划",
@@ -497,15 +481,58 @@ pub fn translate(text: &str) -> Cow<'_, str> {
         "Intense Glaze" => "强烈釉彩",
         "Intense Blending" => "强烈混合",
         "Smudge Pull" => "涂抹拉动",
-        "Maximum Speed Distance" => "最大速度距离",
-        "Spacing Jitter" => "间距抖动",
         "Palette" => "调色板",
         "Active palette" | "Active Palette" => "当前调色板",
-        "No results" => "无结果",
+        "Assisted Reference" => "辅助参考",
+        "Brush extras" => "画笔扩展",
+        "Cursor outline" => "光标轮廓",
+        "Customize icon" => "自定义图标",
+        "Filter Layer" => "滤镜图层",
+        "Hover fill" => "悬停填充",
+        "How far the pen moves before a brush's speed dynamics count it as fast." => "控制画笔速度动态将笔的移动判定为快速所需的距离。",
+        "Insert a private file" => "插入私有文件",
+        "Insert a private photo" => "插入私有照片",
+        "It goes back to its last reset point, or to how it came. It can't be undone." => "它将恢复到上一个重置点或初始状态。此操作无法撤销。",
+        "Jitter Lateral" => "横向抖动",
+        "Jitter Linear" => "线性抖动",
+        "New artworks don't record their time-lapse." => "新建作品不会录制延时摄影。",
+        "Nothing imported yet. Import a .procraft-plugin file to add one." => "尚未导入任何内容。导入 .procraft-plugin 文件以添加插件。",
+        "Nothing is drawn there." => "此处没有绘制内容。",
+        "Now a plugin" => "新建插件",
+        "Paste Private" => "粘贴私有内容",
+        "Per brush" => "单支画笔",
+        "Preview size" => "预览尺寸",
+        "Replace Material Map Content" => "替换材质贴图内容",
+        "Return ends the typing" => "按 Enter 键结束输入",
+        "Roundness Horizontal Jitter" => "水平圆度抖动",
+        "Roundness Vertical Jitter" => "垂直圆度抖动",
+        "Several layers are chosen" => "已选中多个图层",
+        "Share's formats open" => "分享格式已打开",
+        "Shared Reference" => "共享参考",
+        "Size compression" => "尺寸压缩",
+        "Start Gallery Recovery" => "开始画廊恢复",
+        "Strokes made in an adjustment undo together once it is left." => "离开调整面板后，在调整过程中绘制的笔划会一起撤销。",
+        "Take a private photo" => "拍摄私有照片",
+        "Taper properties" => "渐隐属性",
+        "The pair becomes two brushes again, side by side in the set. It can't be undone." => "这对画笔将恢复为画笔集中并排的两支画笔。此操作无法撤销。",
+        "This couldn't be removed." => "无法移除此内容。",
+        "This works on one layer at a time: choose just one." => "此操作一次只能应用于一个图层：请只选择一个图层。",
+        "Those meshes aren't in the same texture set" => "这些网格不属于同一个纹理集",
+        "Threshold Amount" => "阈值量",
+        "Tip Attachment" => "笔尖附着",
+        "Tip animation" => "笔尖动画",
+        "Touch properties" => "触控属性",
+        "Touch taper" => "触控渐隐",
+        "Uncombine these brushes?" => "取消合并这些画笔？",
+        "Undo brings them back." => "撤销即可恢复。",
+        "Undo, redo, tools and panels click as they are used." => "使用撤销、重做、工具和面板时播放点击音效。",
+        "Uniformed Glaze" => "均匀釉彩",
+        "Use stamp preview" => "使用印章预览",
         _ => return Cow::Borrowed(text),
     };
     Cow::Borrowed(chinese)
 }
+
 
 /// Inter (bundled with the Android app, OFL) for all text, egui's own fonts behind it for what it
 /// lacks, and the system's behind those for other scripts (read on a thread of their own, put in
@@ -723,7 +750,7 @@ pub fn wrapped(
         extra_letter_spacing: TRACKING * size,
         ..Default::default()
     };
-    job.append(text, 0.0, format);
+    job.append(translate(text).as_ref(), 0.0, format);
     job.wrap.max_width = width;
     painter.layout_job(job)
 }
@@ -747,7 +774,7 @@ pub fn wrapped_centred(
         line_height: Some(line_height),
         ..Default::default()
     };
-    job.append(text, 0.0, format);
+    job.append(translate(text).as_ref(), 0.0, format);
     job.wrap.max_width = width;
     job.halign = egui::Align::Center;
     painter.layout_job(job)
@@ -778,7 +805,7 @@ pub fn dragged_by(held: &mut Option<(egui::Id, f32)>, response: &egui::Response)
 pub fn text_width(painter: &Painter, text: &str, size: f32, weight: Weight) -> f32 {
     let mut job = LayoutJob::default();
     let format = TextFormat { font_id: weight.font(size), extra_letter_spacing: TRACKING * size, ..Default::default() };
-    job.append(text, 0.0, format);
+    job.append(translate(text).as_ref(), 0.0, format);
     painter.layout_job(job).size().x
 }
 
